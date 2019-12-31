@@ -16,27 +16,32 @@ index on username, unique: true
 index on email, unique: true
 index on session_token, unique: true
 
-**Playlists**
+**Channels**
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
 |id| integer| not null, primary key|
-|user_id| integer| not null, foreign key|
-
-user_id references users
-
-**Follows**
-
-|Column Name| Data Type | Details|
-|-----------|-----------|--------|
-|id| integer| not null, primary key|
-|user_id| integer| not null, foreign key|
 |host_id| integer| not null, foreign key|
+|created_at| datetime | not null|
+|channel_name| string | not null|
+|workspace_id| integer | not null, foreign key|
 
-user_id references users
+host_id references users
+workspace_id references workspaces
+
+
+
+**Workspaces**
+
+|Column Name| Data Type | Details|
+|-----------|-----------|--------|
+|id| integer| not null, primary key|
+|host_id| integer| not null, foreign key|
+|created_at| datetime| not null|
+
 host_id references users
 
-**Tracks**
+**Files**
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
