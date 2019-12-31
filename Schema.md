@@ -47,6 +47,7 @@ host_id references users
 private_messages: 1 if true, 0 if false
 
 **Workspace Memberships**
+
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
 |id| integer| not null, primary key|
