@@ -7,7 +7,7 @@ Frontend Routes
 MVP
 
 [Live Page](http://www.google.com)
-+ [Schema] ()
++ [Schema] (./schema)
 + [Sample State] ()
 + [Backend Routes] ()
 + [Frontend Routes] ()
