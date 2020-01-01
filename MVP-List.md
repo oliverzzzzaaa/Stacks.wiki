@@ -7,6 +7,8 @@ Features Include:
 3. **Live chat**
 4. **Channels**
 5. **Direct Message**
+⋅⋅⋅+Users can send messages to other users within the same workspace
+⋅⋅⋅+Messages will be saved 
 6. **Teams or multi-person DM**
 7. **Production README**
 
