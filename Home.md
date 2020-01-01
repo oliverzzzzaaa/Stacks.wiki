@@ -6,6 +6,9 @@ Backend Routes
 Frontend Routes
 MVP
 
-[Live Page] (http://www.google.com)
+[Live Page](http://www.google.com)
 + [Schema] ()
-+ [Schema] ()
++ [Sample State] ()
++ [Backend Routes] ()
++ [Frontend Routes] ()
++ [MVP List] ()
