@@ -8,7 +8,7 @@ Features Include:
 4. **Channels**
 5. **Direct Message**
 6. **Teams or multi-person DM**
-7. Production README 
+7. **Production README**
 
 
 Bonus: Search Messages
