@@ -41,6 +41,7 @@ workspace_id references workspaces
 |id| integer| not null, primary key|
 |host_id| integer| not null, foreign key|
 |private_message| integer | not null |
+|workspace_name| string | not null, unique: true|
 |created_at| datetime| not null|
 
 host_id references users
