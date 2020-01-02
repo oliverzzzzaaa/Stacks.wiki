@@ -99,8 +99,8 @@ entities: {
                 userId: 1,
                 channelId: 1,
                 workspaceId: 1,
-                createdAt: {'Wed Jan 01 2020 21:37:10 GMT-0800 (Pacific Standard Time)'},
-                updatedAt: {'Wed Jan 01 2020 21:37:10 GMT-0800 (Pacific Standard Time)'}
+                createdAt: 'Wed Jan 01 2020 21:37:10 GMT-0800 (Pacific Standard Time)',
+                updatedAt: 'Wed Jan 01 2020 21:37:10 GMT-0800 (Pacific Standard Time)'
             },
             2: {
                 id: 2,
@@ -108,8 +108,8 @@ entities: {
                 userId: 2,
                 channelId: 1,
                 workspaceId: 1,
-                createdAt: {'Wed Jan 01 2020 21:40:10 GMT-0800 (Pacific Standard Time)'},
-                updatedAt: {'Wed Jan 01 2020 21:40:10 GMT-0800 (Pacific Standard Time)'}
+                createdAt: 'Wed Jan 01 2020 21:40:10 GMT-0800 (Pacific Standard Time)',
+                updatedAt: 'Wed Jan 01 2020 21:40:10 GMT-0800 (Pacific Standard Time)'
             },
             3: {
                 id: 3,
@@ -117,10 +117,11 @@ entities: {
                 userId: 3,
                 channelId: 1,
                 workspaceId: 1,
-                createdAt: {'Wed Jan 01 2020 21:40:20 GMT-0800 (Pacific Standard Time)'},
-                updatedAt: {'Wed Jan 01 2020 21:40:20 GMT-0800 (Pacific Standard Time)'}
+                createdAt: 'Wed Jan 01 2020 21:40:20 GMT-0800 (Pacific Standard Time)',
+                updatedAt: 'Wed Jan 01 2020 21:40:20 GMT-0800 (Pacific Standard Time)'
             }
-        },
+        }
+    },
     ui: {
         messagesLoading: false,
         filesLoading: false
