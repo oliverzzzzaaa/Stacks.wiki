@@ -25,7 +25,6 @@ index on session_token, unique: true
 |host_id| integer| not null, foreign key|
 |created_at| datetime | not null|
 |channel_name| string | not null|
-|channel_title| string | not null |
 |channel_topic| string | not null|
 |private_message| integer | not null |
 |workspace_id| integer | not null, foreign key|
