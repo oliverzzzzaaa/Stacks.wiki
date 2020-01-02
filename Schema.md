@@ -74,7 +74,7 @@ user_id references users
 channel_id references channels
 workspace_id references workspaces
 
-**Files**
+**Files (If I have time)** 
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
