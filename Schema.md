@@ -27,9 +27,11 @@ index on session_token, unique: true
 |channel_name| string | not null|
 |channel_title| string | not null |
 |channel_topic| string | not null|
+|private_message| integer | not null |
 |workspace_id| integer | not null, foreign key|
 
 host_id references users
+private_messages: 1 if true, 0 if false
 workspace_id references workspaces
 
 
@@ -40,12 +42,11 @@ workspace_id references workspaces
 |-----------|-----------|--------|
 |id| integer| not null, primary key|
 |host_id| integer| not null, foreign key|
-|private_message| integer | not null |
 |workspace_name| string | not null, unique: true|
 |created_at| datetime| not null|
 
 host_id references users
-private_messages: 1 if true, 0 if false
+
 
 **Workspace Memberships**
 
