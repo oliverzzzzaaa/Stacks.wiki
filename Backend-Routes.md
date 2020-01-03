@@ -1,9 +1,8 @@
 **HTML**
 + GET / StaticPagesController#Root
 
-** API Endpoints**
-
 -------------------
+**API Endpoints**
 
 **Users**
 
