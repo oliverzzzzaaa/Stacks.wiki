@@ -1,3 +1,4 @@
+belongs to associations, bullet point indices
 # **Database Schema**
 
 # ``` users ```
