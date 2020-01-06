@@ -45,7 +45,7 @@
 |-----------|-----------|--------|
 |``` id ```| integer| not null, primary key|
 |``` host_id ```| integer| not null, foreign key|
-|``` workspace_name ```| string | not null, unique: true|
+|``` workspace_name ```| string | not null, unique|
 |``` created_at ```| datetime| not null|
 
 ``` host_id ``` references ``` users ```
