@@ -14,7 +14,9 @@
 |updated_at| datetime | not null|
 
 index on username, unique: true
+
 index on email, unique: true
+
 index on session_token, unique: true
 
 **Channels**
@@ -30,7 +32,9 @@ index on session_token, unique: true
 |workspace_id| integer | not null, foreign key|
 
 host_id references users
+
 private_messages: 1 if true, 0 if false
+
 workspace_id references workspaces
 
 
@@ -56,6 +60,7 @@ host_id references users
 |workspace_id| integer | not null, foreign key|
 
 user_id references users
+
 workspace_id references workspace
 
 **Messages**
@@ -71,7 +76,9 @@ workspace_id references workspace
 |updated_at| datetime | not null|
 
 user_id references users
+
 channel_id references channels
+
 workspace_id references workspaces
 
 **Files (If I have time)** 
