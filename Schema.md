@@ -63,6 +63,18 @@
 
 ``` workspace_id ``` references ``` workspace ```
 
+# ``` channel_memberships ```
+
+|Column Name| Data Type | Details|
+|-----------|-----------|--------|
+|``` id ```| integer| not null, primary key|
+|``` user_id ```| integer | not null, foreign key|
+|``` channel_id ```| integer | not null, foreign key|
+
+``` user_id ``` references ``` users ```
+
+``` channel_id ``` references ``` channels ```
+
 # ``` messages ```
 
 |Column Name| Data Type | Details|
