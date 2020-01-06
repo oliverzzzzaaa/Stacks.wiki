@@ -22,6 +22,10 @@ belongs to associations, bullet point indices
 
 + ``` users ``` has many ``` channels ```
 
++ ``` users ``` has many ``` workspaces ```
+
++ ``` users ``` has many ``` messages ```
+
 # ``` channels ```
 
 |Column Name| Data Type | Details|
@@ -39,6 +43,14 @@ belongs to associations, bullet point indices
 + ``` private_messages: ``` 1 if true, 0 if false
 
 + ``` workspace_id ``` references ``` workspaces ```
+
++ ``` channels ``` has many ``` workspaces ```
+
++ ```channels ``` belongs to ``` users ```
+
++ ``` channel ``` belongs to ``` workspace ```
+
++ ``` channel ``` has many ```messages ```
 
 
 
@@ -95,6 +107,8 @@ belongs to associations, bullet point indices
 + ``` channel_id ``` references ``` channels ```
 
 + ``` workspace_id ``` references ``` workspaces ```
+
++ ``` messages ``` belongs to ``` users ```
 
 # ``` files ```
 
