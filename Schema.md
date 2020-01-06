@@ -1,6 +1,6 @@
 **Database Schema**
 
-**Users**
+# ``` users ```
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
@@ -19,7 +19,7 @@
 
 + index on ```session_token, unique: true```
 
-**Channels**
+# ``` channels ```
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
@@ -39,7 +39,7 @@
 
 
 
-**Workspaces**
+# ``` workspaces ```
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
@@ -51,7 +51,7 @@
 ``` host_id ``` references ``` users ```
 
 
-**Workspace Memberships**
+# ``` workspace_memberships ```
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
@@ -63,7 +63,7 @@
 
 ``` workspace_id ``` references ``` workspace ```
 
-**Messages**
+# ``` messages ```
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
@@ -81,7 +81,7 @@
 
 ``` workspace_id ``` references ``` workspaces ```
 
-**Files (If I have time)** 
+# ``` files ```
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
