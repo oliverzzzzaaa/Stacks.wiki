@@ -10,5 +10,5 @@ MVP
 + [Schema](./schema)
 + [Sample State](./Sample-State)
 + [Backend Routes](./Backend-Routes)
-+ [Frontend Routes]()
-+ [MVP List]()
++ [Frontend Routes](./Frontend-Routes)
++ [MVP List](./MVP-List)
