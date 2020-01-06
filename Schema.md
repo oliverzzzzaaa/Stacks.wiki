@@ -1,17 +1,17 @@
-**Database Schema**
+# **Database Schema**
 
 # ``` users ```
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
-|id | integer | not null, primary key|
-|username   | string    |not null, indexed, unique|
-| email | string | not null, indexed, unique |
-|password_digest| string| not null|
-|session_token| string| not null|
-|name| string | not null |
-|created_at| datetime | not null|
-|updated_at| datetime | not null|
+|``` id ```| integer | not null, primary key|
+|``` username ```  | string    |not null, indexed, unique|
+|``` email ```| string | not null, indexed, unique |
+|``` password_digest ```| string| not null|
+|``` session_token ```| string| not null|
+|``` name ```| string | not null |
+|``` created_at ```| datetime | not null|
+|``` updated_at ```| datetime | not null|
 
 + index on ```username, unique: true```
 
@@ -23,13 +23,13 @@
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
-|id| integer| not null, primary key|
-|host_id| integer| not null, foreign key|
-|created_at| datetime | not null|
-|channel_name| string | not null|
-|channel_topic| string | not null|
-|private_message| integer | not null |
-|workspace_id| integer | not null, foreign key|
+|``` id ```| integer| not null, primary key|
+|``` host_id ```| integer| not null, foreign key|
+|``` created_at ```| datetime | not null|
+|``` channel_name ```| string | not null|
+|``` channel_topic ```| string | not null|
+|``` private_message ```| integer | not null |
+|``` workspace_id ```| integer | not null, foreign key|
 
 ``` host_id ``` references ``` users ```
 
@@ -43,10 +43,10 @@
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
-|id| integer| not null, primary key|
-|host_id| integer| not null, foreign key|
-|workspace_name| string | not null, unique: true|
-|created_at| datetime| not null|
+|``` id ```| integer| not null, primary key|
+|``` host_id ```| integer| not null, foreign key|
+|``` workspace_name ```| string | not null, unique: true|
+|``` created_at ```| datetime| not null|
 
 ``` host_id ``` references ``` users ```
 
@@ -55,9 +55,9 @@
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
-|id| integer| not null, primary key|
-|user_id| integer | not null, foreign key|
-|workspace_id| integer | not null, foreign key|
+|``` id ```| integer| not null, primary key|
+|``` user_id ```| integer | not null, foreign key|
+|``` workspace_id ```| integer | not null, foreign key|
 
 ``` user_id ``` references ``` users ```
 
@@ -67,13 +67,13 @@
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
-|id| integer| not null, primary key|
-|body| string | not null |
-|user_id| integer | not null, foreign key|
-|channel_id| integer | not null, foreign key|
-|workspace_id| integer | not null, foreign key|
-|created_at| datetime | not null|
-|updated_at| datetime | not null|
+|``` id ```| integer| not null, primary key|
+|``` body ```| string | not null |
+|``` user_id ```| integer | not null, foreign key|
+|``` channel_id ```| integer | not null, foreign key|
+|``` workspace_id ```| integer | not null, foreign key|
+|``` created_at ```| datetime | not null|
+|``` updated_at ```| datetime | not null|
 
 ``` user_id ``` references ``` users ```
 
@@ -85,8 +85,8 @@
 
 |Column Name| Data Type | Details|
 |-----------|-----------|--------|
-|id| integer| not null, primary key|
-|user_id| integer| not null, foreign key|
+|``` id ```| integer| not null, primary key|
+|``` user_id ```| integer| not null, foreign key|
 
 ``` user_id ``` references ```users ```
 
