@@ -122,15 +122,15 @@ entities: {
             }
         }
     },
-    ui: {
-        messagesLoading: false,
-        filesLoading: false
+ui: {
+     messagesLoading: false,
+     filesLoading: false
     },
     errors: {
         workspace: ["We couldn’t find your workspace. If you can’t remember your workspace’s address, we can send you a reminder."],
         login: ["Sorry, you entered an incorrect email address or password."]
     },
-    session: {
-        currentUserId: 2
+session: {
+     currentUserId: 2
     }
 ```
