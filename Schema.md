@@ -20,6 +20,8 @@ belongs to associations, bullet point indices
 
 + index on ```session_token, unique: true```
 
++ ``` users ``` has many ``` channels ```
+
 # ``` channels ```
 
 |Column Name| Data Type | Details|
@@ -32,11 +34,11 @@ belongs to associations, bullet point indices
 |``` private_message ```| integer | not null |
 |``` workspace_id ```| integer | not null, foreign key|
 
-``` host_id ``` references ``` users ```
++ ``` host_id ``` references ``` users ```
 
-``` private_messages: ``` 1 if true, 0 if false
++ ``` private_messages: ``` 1 if true, 0 if false
 
-``` workspace_id ``` references ``` workspaces ```
++ ``` workspace_id ``` references ``` workspaces ```
 
 
 
@@ -49,7 +51,7 @@ belongs to associations, bullet point indices
 |``` workspace_name ```| string | not null, unique|
 |``` created_at ```| datetime| not null|
 
-``` host_id ``` references ``` users ```
++ ``` host_id ``` references ``` users ```
 
 
 # ``` workspace_memberships ```
@@ -60,9 +62,9 @@ belongs to associations, bullet point indices
 |``` user_id ```| integer | not null, foreign key|
 |``` workspace_id ```| integer | not null, foreign key|
 
-``` user_id ``` references ``` users ```
++ ``` user_id ``` references ``` users ```
 
-``` workspace_id ``` references ``` workspace ```
++ ``` workspace_id ``` references ``` workspace ```
 
 # ``` channel_memberships ```
 
@@ -72,9 +74,9 @@ belongs to associations, bullet point indices
 |``` user_id ```| integer | not null, foreign key|
 |``` channel_id ```| integer | not null, foreign key|
 
-``` user_id ``` references ``` users ```
++ ``` user_id ``` references ``` users ```
 
-``` channel_id ``` references ``` channels ```
++ ``` channel_id ``` references ``` channels ```
 
 # ``` messages ```
 
@@ -88,11 +90,11 @@ belongs to associations, bullet point indices
 |``` created_at ```| datetime | not null|
 |``` updated_at ```| datetime | not null|
 
-``` user_id ``` references ``` users ```
++ ``` user_id ``` references ``` users ```
 
-``` channel_id ``` references ``` channels ```
++ ``` channel_id ``` references ``` channels ```
 
-``` workspace_id ``` references ``` workspaces ```
++ ``` workspace_id ``` references ``` workspaces ```
 
 # ``` files ```
 
@@ -101,6 +103,6 @@ belongs to associations, bullet point indices
 |``` id ```| integer| not null, primary key|
 |``` user_id ```| integer| not null, foreign key|
 
-``` user_id ``` references ```users ```
++ ``` user_id ``` references ```users ```
 
 
