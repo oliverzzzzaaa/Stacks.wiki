@@ -5,5 +5,4 @@
       + ``` Side Bar```
       + ``` Main ```
          + ``` /:workspaceId ``` ```Workspace```
-            + ``` /:workspaceId/:channelId ```  ```Channel```
-               + ``` /:workspaceId/:channelId ``` ```Messages```
+            + ``` /:workspaceId/:channelId ```  ```Channel and all Messages from that channel```
