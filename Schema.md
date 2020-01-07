@@ -64,7 +64,7 @@ belongs to associations, bullet point indices
 |``` created_at ```| datetime| not null|
 
 + ``` host_id ``` references ``` users ```
-
++ index on ```workspace_name, unique: true```
 
 # ``` workspace_memberships ```
 
