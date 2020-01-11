@@ -6,7 +6,7 @@ Backend Routes
 Frontend Routes
 MVP
 
-[Live Page](http://www.google.com)
+[Live Page](https://stacks-of-slacks.herokuapp.com/#/)
 + [Schema](./schema)
 + [Sample State](./Sample-State)
 + [Backend Routes](./Backend-Routes)
