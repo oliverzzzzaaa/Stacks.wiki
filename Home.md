@@ -1,11 +1,5 @@
 Welcome to the Stacks wiki!
 
-Schema
-Sample State
-Backend Routes
-Frontend Routes
-MVP
-
 [Live Page](https://stacks-of-slacks.herokuapp.com/#/)
 + [Schema](./schema)
 + [Sample State](./Sample-State)
